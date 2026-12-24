@@ -1,8 +1,9 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  color-scheme: dark;
+  --background: #05080c;
+  --foreground: #ededed;
 }
 
 @theme inline {
@@ -12,17 +13,10 @@
   --font-mono: var(--font-geist-mono);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
-}
-
 body {
   min-height: 100vh;
   min-height: 100dvh;
-  background: var(--background);
+  background: #05080c;
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
 }
@@ -31,6 +25,8 @@ body {
   display: flex;
   min-height: 100vh;
   min-height: 100dvh;
+  background: #05080c;
+  color: #ededed;
 }
 
 .app-content {
@@ -41,6 +37,7 @@ body {
   min-height: 100vh;
   min-height: 100dvh;
   margin-left: 260px;
+  background: #05080c;
 }
 
 .app-main {

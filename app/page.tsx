@@ -21,7 +21,7 @@ export default function HomePage(): React.ReactElement {
 
   return (
     <>
-      <div className={homePageStyles.container}>
+      <div className={`${homePageStyles.container} page-home`}>
         <div
           className={cn(
             homePageStyles.backgroundGrid.wrapper,

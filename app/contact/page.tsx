@@ -18,7 +18,7 @@ const contacts = [
 
 export default function ContactPage() {
   return (
-    <section className="grid-surface mx-auto min-h-screen w-full max-w-5xl px-5 py-12 sm:px-8 md:px-10 md:py-16 lg:px-12">
+    <section className="page-contact mx-auto min-h-screen w-full max-w-5xl px-5 py-12 sm:px-8 md:px-10 md:py-16 lg:px-12">
 
       <p className="mb-3 font-mono text-xs uppercase tracking-[0.18em] text-zinc-500">
         Let's connect
@@ -48,7 +48,7 @@ export default function ContactPage() {
             href={contact.href}
             target={contact.name === "Email" ? undefined : "_blank"}
             rel="noreferrer"
-            className="group flex min-w-0 items-center gap-4 rounded-xl border border-zinc-800 bg-zinc-900/40 p-4 transition hover:border-zinc-600 hover:bg-zinc-900"
+            className="education-style-card group flex min-w-0 items-center gap-4 rounded-xl border border-zinc-800 bg-zinc-900/40 p-4 transition hover:border-zinc-600 hover:bg-zinc-900"
           >
             <span className="grid h-12 w-12 shrink-0 place-items-center rounded-full bg-zinc-800 text-lg">
               {contact.icon}
@@ -77,7 +77,7 @@ export default function ContactPage() {
         action="mailto:YOUR_EMAIL@example.com"
         method="post"
         encType="text/plain"
-        className="mx-auto grid w-full max-w-3xl gap-5 rounded-2xl border border-zinc-800 bg-zinc-900/40 p-5 sm:p-7 md:p-8"
+        className="education-style-card mx-auto grid w-full max-w-3xl gap-5 rounded-2xl border border-zinc-800 bg-zinc-900/40 p-5 sm:p-7 md:p-8"
       >
 
         <div>

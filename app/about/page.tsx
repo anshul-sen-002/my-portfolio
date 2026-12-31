@@ -29,7 +29,7 @@ const stack = [
 
 export default function AboutPage() {
   return (
-    <section className="mx-auto min-h-screen w-full max-w-4xl px-5 py-12 sm:px-8 md:px-10 md:py-16 lg:px-12">
+    <section className="page-about mx-auto min-h-screen w-full max-w-4xl px-5 py-12 sm:px-8 md:px-10 md:py-16 lg:px-12">
 
       <p className="mb-3 font-mono text-xs uppercase tracking-[0.18em] text-zinc-500">
         A little about me

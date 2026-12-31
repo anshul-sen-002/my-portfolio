@@ -12,13 +12,15 @@ const iconPaths = {
   home: "m3 10 9-7 9 7v10a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z",
   projects: "M3.5 4.5h7v7h-7zM13.5 12.5h7v7h-7zM13.5 4.5h7v5h-7zM3.5 14.5h7v5h-7z",
   experience: "M8 4V3a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v1m-13 0h18v16H3zM3 10h18M10 10v2h4v-2",
+  education: "M2 9l10-5 10 5-10 5L2 9zm4 2.5V16c3.2 2.5 8.8 2.5 12 0v-4.5M22 9v6",
   tools: "M14.5 6.5a5 5 0 0 0-6.8 6.8l-5.2 5.2 3 3 5.2-5.2a5 5 0 0 0 6.8-6.8l-3.2 3.2-3-3z",
   about: "M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM4 21a8 8 0 0 1 16 0",
   contact: "M3 5h18v14H3zM3 6l9 7 9-7",
 };
 const navItems = [
   ["/", "Home", iconPaths.home], ["/projects", "Projects", iconPaths.projects],
-  ["/experience", "Experience", iconPaths.experience], ["/tools", "Tools", iconPaths.tools],
+  ["/experience", "Experience", iconPaths.experience], ["/education", "Education", iconPaths.education],
+  ["/tools", "Tools", iconPaths.tools],
   ["/about", "About", iconPaths.about], ["/contact", "Contact", iconPaths.contact],
 ] as const;
 const socials = [

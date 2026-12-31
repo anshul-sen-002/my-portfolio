@@ -34,7 +34,7 @@ const roles = [
 
 export default function ExperiencePage() {
   return (
-    <section className="mx-auto min-h-screen w-full max-w-6xl px-5 py-12 sm:px-8 md:px-10 md:py-16 lg:px-12">
+    <section className="page-experience mx-auto min-h-screen w-full max-w-6xl px-5 py-12 sm:px-8 md:px-10 md:py-16 lg:px-12">
       <p className="mb-3 font-mono text-xs uppercase tracking-[0.18em] text-zinc-500">
         Learning, building & growing
       </p>
@@ -62,7 +62,7 @@ export default function ExperiencePage() {
                 )}
               </div>
 
-              <div className="rounded-2xl border border-zinc-800 bg-zinc-900/60 p-5 transition hover:border-zinc-700 sm:p-6">
+              <div className="education-style-card rounded-2xl border border-zinc-800 bg-zinc-900/60 p-5 transition hover:border-zinc-700 sm:p-6">
                 <div className="flex flex-col gap-3 sm:flex-row sm:items-start sm:justify-between">
                   <div>
                     <p className="font-mono text-sm text-indigo-300">
@@ -102,7 +102,7 @@ export default function ExperiencePage() {
           ))}
         </div>
 
-        <aside className="h-fit rounded-2xl border border-zinc-800 bg-zinc-900/50 p-6 lg:sticky lg:top-8">
+        <aside className="education-style-card h-fit rounded-2xl border border-zinc-800 bg-zinc-900/50 p-6 lg:sticky lg:top-8">
           <span className="grid h-11 w-11 place-items-center rounded-xl bg-indigo-400/10 text-xl text-indigo-300">
             ✳
           </span>

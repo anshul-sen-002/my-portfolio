@@ -40,7 +40,7 @@ export const homePageStyles = {
 
   // Article/Video card
   article: {
-    wrapper: "max-w-[720px] overflow-hidden rounded-2xl border border-slate-800 bg-zinc-900 shadow-lg",
+    wrapper: "education-style-card max-w-[720px] overflow-hidden rounded-2xl border border-slate-800 bg-zinc-900 shadow-lg",
     videoContainer: "relative w-full h-auto overflow-hidden",
     video: "w-full h-auto max-h-[400px] object-cover",
     videoStyles: {
@@ -537,7 +537,7 @@ export const sidebarStyles = {
   bottomNavContainer: "mx-auto w-full px-3 pb-3 pointer-events-auto",
   bottomNavInner: "max-w-lg mx-auto",
   bottomNavBar: "w-full bg-zinc-900/95 backdrop-blur-sm border border-zinc-800 px-1.5 py-1.5 flex items-center gap-1 shadow-2xl shadow-black/40 rounded-xl",
-  bottomNavGrid: "grid min-w-0 flex-1 grid-cols-6 gap-0.5",
+  bottomNavGrid: "grid min-w-0 flex-1 grid-cols-7 gap-0.5",
   bottomNavLink: "min-w-0 p-2 rounded-lg transition-all duration-200 flex items-center justify-center",
   bottomNavLinkActive: "text-zinc-50 bg-zinc-800",
   bottomNavLinkInactive: "text-zinc-400 hover:text-zinc-200 hover:bg-zinc-800/50",

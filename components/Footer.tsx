@@ -1,6 +1,7 @@
-"use client";
+﻿"use client";
 
 import React, { useEffect, useState } from "react";
+import Link from "next/link";
 import { TextHoverEffect } from "./ui/text-hover-effect";
 
 const formatTime = () => new Date().toDateString();
@@ -21,7 +22,7 @@ const Footer = () => {
   return (
     <footer className="relative mx-auto mt-auto pb-12 md:pb-0 max-w-303 bg-zinc-950 border-t border-zinc-800 text-zinc-300 overflow-hidden">
       <div className="flex flex-col sm:flex-row items-center justify-between gap-4 px-20 py-5">
-        <div className="text-lg cursor-pointer">Reach out →</div>
+        <Link href="/contact" className="text-lg cursor-pointer transition-colors hover:text-sky-300">Reach out &#8594;</Link>
         <TextHoverEffect text="ANSHUL" />
         <div className="text-lg">{timeNow}</div>
       </div>
@@ -30,3 +31,4 @@ const Footer = () => {
 };
 
 export default Footer;
+

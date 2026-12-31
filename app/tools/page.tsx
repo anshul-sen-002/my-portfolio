@@ -43,7 +43,7 @@ const categories = [
 
 export default function ToolsPage() {
   return (
-    <section className="mx-auto min-h-screen w-full max-w-[1600px] px-5 py-12 sm:px-8 md:px-10 md:py-16 lg:px-16">
+    <section className="page-tools mx-auto min-h-screen w-full max-w-[1600px] px-5 py-12 sm:px-8 md:px-10 md:py-16 lg:px-16">
 
       <p className="mb-3 font-mono text-xs uppercase tracking-[0.18em] text-zinc-500">
         My developer toolkit
@@ -80,7 +80,7 @@ export default function ToolsPage() {
                 {categoryTools.map(([name, description, image]) => (
                   <article
                     key={name}
-                    className="group flex items-center gap-4 rounded-xl border border-zinc-800 bg-[radial-gradient(ellipse_at_55%_50%,#3f3f46_0%,#202024_43%,#111113_83%)] p-4 transition duration-300 hover:-translate-y-1 hover:border-zinc-600"
+                    className="education-style-card group flex items-center gap-4 rounded-xl border border-zinc-800 bg-[radial-gradient(ellipse_at_55%_50%,#3f3f46_0%,#202024_43%,#111113_83%)] p-4 transition duration-300 hover:-translate-y-1 hover:border-zinc-600"
                   >
                     <div className="h-12 w-12 shrink-0 overflow-hidden rounded-xl bg-white p-1">
                       <Image
@@ -116,7 +116,7 @@ export default function ToolsPage() {
         })}
       </div>
 
-      <aside className="mt-12 flex items-start gap-3 rounded-xl border border-zinc-800 bg-zinc-900/40 p-5 text-sm leading-7 text-zinc-400">
+      <aside className="education-style-card mt-12 flex items-start gap-3 rounded-xl border border-zinc-800 bg-zinc-900/40 p-5 text-sm leading-7 text-zinc-400">
         <span className="text-indigo-300">✦</span>
         <p>
           Always exploring better ways to build. My toolkit evolves

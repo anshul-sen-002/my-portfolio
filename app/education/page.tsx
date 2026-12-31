@@ -1,3 +1,5 @@
+import ScrollReveal from "@/components/ScrollReveal";
+
 const education = [
   {
     level: "Bachelor of Computer Applications",
@@ -39,10 +41,10 @@ export default function EducationPage() {
       </p>
 
       <div className="grid gap-5 md:grid-cols-2">
-        {education.map((item) => (
+        {education.map((item, index) => (
+          <ScrollReveal key={item.level} className={item.current ? "md:col-span-2" : undefined} delay={index * 0.1}>
           <article
-            key={item.level}
-            className={`education-style-card rounded-2xl border p-6 transition duration-300 hover:-translate-y-1 hover:border-zinc-600 ${item.current ? "md:col-span-2" : ""}`}
+            className="education-style-card h-full rounded-2xl border p-6 transition duration-300 hover:border-zinc-600"
           >
             <div className="flex flex-wrap items-start justify-between gap-4">
               <div>
@@ -72,6 +74,7 @@ export default function EducationPage() {
               </div>
             )}
           </article>
+          </ScrollReveal>
         ))}
       </div>
     </section>

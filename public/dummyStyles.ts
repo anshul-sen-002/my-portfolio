@@ -3,11 +3,11 @@ import type { CSSProperties } from "react";
 
 export const homePageStyles = {
   // Layout and container styles
-  container: "relative z-10 min-h-0 overflow-hidden bg-[#05080c] px-6 pt-0 pb-12 sm:px-8 md:px-20 md:pt-12 md:pb-12",
+  container: "relative z-10 min-h-0 overflow-hidden bg-transparent px-6 pt-0 pb-12 sm:px-8 md:px-20 md:pt-12 md:pb-12",
 
   // Background grid pattern
   backgroundGrid: {
-    wrapper: "home-background-grid pointer-events-none absolute inset-0 -z-10 select-none",
+    wrapper: "home-background-grid pointer-events-none absolute inset-0 z-0 select-none",
     pattern: ""
   },
 
@@ -24,7 +24,7 @@ export const homePageStyles = {
 
   // Callout card
   calloutCard: {
-    wrapper: "mb-12 w-full rounded-[24px] border border-sky-400/25 bg-slate-950/55 p-4 backdrop-blur-md transition-all hover:border-sky-400/50 hover:bg-slate-900/70 sm:p-5 md:mb-20",
+    wrapper: "mb-12 w-full rounded-[24px] border border-sky-300/25 bg-slate-900/60 p-4 backdrop-blur-md transition-all duration-200 hover:-translate-y-0.5 hover:border-sky-300/40 hover:bg-slate-800/70 sm:p-5 md:mb-20",
     innerContainer: "flex flex-row items-center justify-between gap-3 sm:gap-4",
     textContainer: "flex items-center gap-3 min-w-0",
     icon: "h-6 w-6 shrink-0 text-sky-400",
@@ -40,7 +40,7 @@ export const homePageStyles = {
 
   // Article/Video card
   article: {
-    wrapper: "education-style-card max-w-[720px] overflow-hidden rounded-2xl border border-slate-800 bg-zinc-900 shadow-lg",
+    wrapper: "education-style-card max-w-[720px] overflow-hidden rounded-2xl border border-slate-700/80 bg-slate-900/80",
     videoContainer: "relative w-full h-auto overflow-hidden",
     video: "w-full h-auto max-h-[400px] object-cover",
     videoStyles: {
@@ -455,7 +455,7 @@ export const projectDetailStyles = {
 
 export const sidebarStyles = {
   // Mobile top navbar
-  mobileTopNav: "mobile-topbar md:hidden relative z-[100] border-b border-sky-400/10 px-4 py-3",
+  mobileTopNav: "mobile-topbar md:hidden relative z-[100] border-b border-white/5 px-4 py-3",
   mobileTopNavInner: "flex min-h-11 items-center justify-between gap-3",
   mobileHomeMenuButton: "flex h-10 w-10 shrink-0 items-center justify-center text-zinc-100 transition-colors hover:text-sky-300 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-sky-400",
   mobileAvatarContainer: "flex items-center gap-3",
@@ -468,7 +468,7 @@ export const sidebarStyles = {
   mobileSpacer: "mobile-grid-gap md:hidden h-6",
 
   // Desktop sidebar
-  desktopSidebar: "hidden md:flex flex-col w-[260px] h-screen px-6 py-8 bg-zinc-950 border-r border-zinc-800 fixed left-0 top-0 overflow-y-auto",
+  desktopSidebar: "hidden md:flex flex-col w-[260px] h-screen px-6 py-8 sidebar-premium-gradient border-r border-white/10 fixed left-0 top-0 z-30 overflow-y-auto",
   desktopAvatarContainer: "flex items-center gap-3 mb-6",
   desktopAvatar: "w-12 h-12 rounded-full overflow-hidden ring-1 ring-white/10 shadow-sm",
   desktopAvatarImage: "object-cover",
@@ -479,8 +479,8 @@ export const sidebarStyles = {
   navContainer: "flex-1",
   navList: "space-y-2",
   navItem: "flex items-center gap-3 px-3 py-3 rounded-lg transition-colors duration-150",
-  navItemActive: "bg-zinc-800 text-zinc-50",
-  navItemInactive: "text-zinc-200 hover:bg-zinc-800 hover:text-zinc-50",
+  navItemActive: "bg-white/[0.08] text-slate-50",
+  navItemInactive: "text-slate-300 hover:bg-white/[0.04] hover:text-slate-50",
   navIcon: "w-4 h-4 text-zinc-300",
   navLabel: "text-sm",
 
@@ -503,13 +503,13 @@ export const sidebarStyles = {
   mobileOverlayBgHidden: "opacity-0",
 
   // Mobile sidebar
-  mobileSidebar: "absolute right-0 top-0 h-full w-full max-w-[360px] overflow-y-auto bg-zinc-950 border-l border-zinc-800 transform transition-transform duration-300 ease-out",
+  mobileSidebar: "absolute right-0 top-0 h-full w-full max-w-[360px] overflow-y-auto sidebar-premium-gradient border-l border-white/10 transform transition-transform duration-300 ease-out",
   mobileSidebarVisible: "translate-x-0",
   mobileSidebarHidden: "translate-x-full",
-  mobileSidebarHeader: "flex items-center justify-between gap-4 border-b border-zinc-800 p-6",
+  mobileSidebarHeader: "flex items-center justify-between gap-4 border-b border-white/10 p-6",
   mobileHeaderInner: "flex items-center justify-between mb-0",
   mobileHeaderAvatarContainer: "flex items-center gap-3",
-  mobileCloseButton: "p-2 rounded-lg hover:bg-zinc-800 transition-colors",
+  mobileCloseButton: "p-2 rounded-lg hover:bg-white/[0.06] transition-colors",
   mobileCloseIcon: "w-5 h-5 text-zinc-400",
 
   // Mobile nav content
@@ -528,20 +528,20 @@ export const sidebarStyles = {
   mobileSocialText: "text-sm",
 
   // Mobile footer
-  mobileFooter: "absolute bottom-0 left-0 right-0 p-6 border-t border-zinc-800 bg-zinc-950",
+  mobileFooter: "absolute bottom-0 left-0 right-0 p-6 border-t border-white/10 sidebar-premium-gradient",
   mobileFooterLabel: "text-sm text-zinc-400 mb-4",
   mobileFooterText: "text-xs text-zinc-400 flex justify-between",
 
   // Bottom navigation bar
-  bottomNav: "md:hidden fixed bottom-0 left-0 right-0 z-[120] pointer-events-none",
-  bottomNavContainer: "mx-auto w-full px-3 pb-3 pointer-events-auto",
-  bottomNavInner: "max-w-lg mx-auto",
-  bottomNavBar: "w-full bg-zinc-900/95 backdrop-blur-sm border border-zinc-800 px-1.5 py-1.5 flex items-center gap-1 shadow-2xl shadow-black/40 rounded-xl",
-  bottomNavGrid: "grid min-w-0 flex-1 grid-cols-7 gap-0.5",
-  bottomNavLink: "min-w-0 p-2 rounded-lg transition-all duration-200 flex items-center justify-center",
-  bottomNavLinkActive: "text-zinc-50 bg-zinc-800",
-  bottomNavLinkInactive: "text-zinc-400 hover:text-zinc-200 hover:bg-zinc-800/50",
-  bottomNavIcon: "w-4 h-4",
+  bottomNav: "md:hidden fixed bottom-0 left-0 right-0 z-[105] pointer-events-none",
+  bottomNavContainer: "mx-auto w-full px-3 pb-2 pointer-events-auto",
+  bottomNavInner: "mx-auto w-full max-w-sm",
+  bottomNavBar: "w-full bottom-nav-premium-gradient backdrop-blur-xl border border-sky-200/10 px-2 py-1 shadow-xl shadow-black/25 rounded-[20px]",
+  bottomNavGrid: "grid min-w-0 grid-cols-6",
+  bottomNavLink: "relative flex min-h-[42px] min-w-0 items-center justify-center rounded-xl p-1 transition-colors duration-200",
+  bottomNavLinkActive: "text-sky-300",
+  bottomNavLinkInactive: "text-slate-400 focus-visible:text-sky-300",
+  bottomNavIcon: "h-5 w-5",
   bottomNavDivider: "h-6 w-px bg-zinc-800",
   bottomMenuButton: "p-2 rounded-lg text-zinc-400 hover:text-zinc-200 hover:bg-zinc-800/50 transition-colors",
   bottomMenuIcon: "w-4 h-4",

@@ -38,7 +38,7 @@ export const Cover = ({
       onMouseEnter={() => setHovered(true)}
       onMouseLeave={() => setHovered(false)}
       ref={ref}
-      className="relative hover:bg-neutral-900  group/cover inline-block  bg-neutral-900 px-2 py-2  transition duration-200 rounded-sm"
+      className="relative group/cover inline-block rounded-sm bg-slate-800/70 px-2 py-2 transition duration-200 hover:bg-slate-700/70"
     >
       <AnimatePresence>
         {hovered && (
@@ -70,17 +70,17 @@ export const Cover = ({
                 background="transparent"
                 minSize={0.4}
                 maxSize={1}
-                particleDensity={500}
+                particleDensity={180}
                 className="w-full h-full"
-                particleColor="#FFFFFF"
+                particleColor="#bae6fd"
               />
               <SparklesCore
                 background="transparent"
                 minSize={0.4}
                 maxSize={1}
-                particleDensity={500}
+                particleDensity={180}
                 className="w-full h-full"
-                particleColor="#FFFFFF"
+                particleColor="#bae6fd"
               />
             </motion.div>
           </motion.div>
@@ -101,7 +101,7 @@ export const Cover = ({
       <motion.span
         key={String(hovered)}
         animate={{
-          scale: hovered ? 1.08 : 1,
+          scale: hovered ? 0.94 : 1,
         }}
         exit={{
           filter: "none",
@@ -183,8 +183,8 @@ export const Beam = ({
           }}
         >
           <stop stopColor="#2edfb6" stopOpacity="0" />
-          <stop stopColor="#57f63b" />
-          <stop offset="1" stopColor="#57f63b" stopOpacity="0" />
+      <stop stopColor="#7dd3fc" />
+          <stop offset="1" stopColor="#7dd3fc" stopOpacity="0" />
         </motion.linearGradient>
       </defs>
     </motion.svg>

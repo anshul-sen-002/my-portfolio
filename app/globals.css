@@ -2,7 +2,7 @@
 
 :root {
   color-scheme: dark;
-  --background: #05080c;
+  --background: #080d14;
   --foreground: #ededed;
 }
 
@@ -16,7 +16,12 @@
 body {
   min-height: 100vh;
   min-height: 100dvh;
-  background: #05080c;
+  background-color: #080d14;
+  background-image:
+    radial-gradient(ellipse at 78% 0%, rgb(14 67 96 / 20%), transparent 42%),
+    radial-gradient(ellipse at 12% 32%, rgb(39 48 91 / 16%), transparent 40%),
+    linear-gradient(150deg, #080d14 0%, #0a111b 52%, #070a10 100%);
+  background-attachment: fixed;
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
 }
@@ -25,7 +30,7 @@ body {
   display: flex;
   min-height: 100vh;
   min-height: 100dvh;
-  background: #05080c;
+  background: transparent;
   color: #ededed;
 }
 
@@ -37,7 +42,7 @@ body {
   min-height: 100vh;
   min-height: 100dvh;
   margin-left: 260px;
-  background: #05080c;
+  background: transparent;
 }
 
 .app-main {
@@ -64,20 +69,41 @@ body {
 }
 
 .mobile-topbar {
-  background: #05080c;
+  background-color: #03060c;
+  background-image:
+    radial-gradient(ellipse at 8% 0%, rgb(14 165 233 / 12%), transparent 55%),
+    linear-gradient(145deg, #0b1f38 0%, #081321 42%, #03060c 100%);
+}
+
+.sidebar-premium-gradient {
+  background-color: #03060c;
+  background-image:
+    radial-gradient(ellipse at 12% 0%, rgb(14 165 233 / 12%), transparent 48%),
+    linear-gradient(155deg, #0b1f38 0%, #081321 42%, #03060c 100%);
+}
+
+.bottom-nav-premium-gradient {
+  background-color: rgb(3 6 12 / 96%);
+  background-image:
+    radial-gradient(ellipse at 8% 0%, rgb(14 165 233 / 10%), transparent 54%),
+    linear-gradient(145deg, rgb(11 31 56 / 96%), rgb(8 19 33 / 96%) 42%, rgb(3 6 12 / 97%));
 }
 
 .home-background-grid,
 .mobile-grid-gap {
   background-image:
-    linear-gradient(to right, rgb(31 41 55 / 0.48) 1px, transparent 1px),
-    linear-gradient(to bottom, rgb(31 41 55 / 0.48) 1px, transparent 1px);
+    linear-gradient(to right, rgb(71 85 105 / 0.2) 1px, transparent 1px),
+    linear-gradient(to bottom, rgb(71 85 105 / 0.2) 1px, transparent 1px);
   background-size: 52px 52px;
+  background-attachment: scroll;
+}
+
+.home-background-grid {
   background-attachment: fixed;
 }
 
 .mobile-grid-gap {
-  background-color: #05080c;
+  background-color: transparent;
 }
 
 @media (max-width: 767px) {
@@ -104,21 +130,34 @@ body {
 }
 
 .grid-surface {
-  background-image: linear-gradient(to right, #171717 1px, transparent 1px),
-    linear-gradient(to bottom, #171717 1px, transparent 1px);
+  background-image: linear-gradient(to right, rgb(71 85 105 / 0.2) 1px, transparent 1px),
+    linear-gradient(to bottom, rgb(71 85 105 / 0.2) 1px, transparent 1px);
   background-size: 40px 40px;
 }
 
 .education-style-card {
   border-color: rgb(var(--card-accent, 186 230 253) / 24%) !important;
   background-color: rgb(var(--card-fill, 56 189 248) / 4%) !important;
-  box-shadow: inset 0 1px 0 rgb(125 211 252 / 5%);
+  box-shadow: 0 4px 14px rgb(125 211 252 / 3%), inset 0 1px 0 rgb(186 230 253 / 4%);
   transition: border-color 220ms ease, background-color 220ms ease, box-shadow 220ms ease, translate 220ms ease;
 }
 .education-style-card:hover {
   border-color: rgb(var(--card-accent, 186 230 253) / 40%) !important;
   background-color: rgb(var(--card-fill, 56 189 248) / 8%) !important;
-  box-shadow: 0 14px 32px rgb(var(--card-fill, 56 189 248) / 9%) !important;
+  box-shadow: 0 7px 18px rgb(125 211 252 / 5%) !important;
+  translate: 0 -2px;
+}
+.tool-card-modern {
+  background-image:
+    radial-gradient(ellipse at 100% 0%, rgb(99 102 241 / 16%), transparent 44%),
+    linear-gradient(135deg, #151b2a 0%, #0c131f 58%, #0d1721 100%);
+  border-color: rgb(129 140 248 / 18%) !important;
+}
+.tool-card-modern:hover {
+  background-image:
+    radial-gradient(ellipse at 100% 0%, rgb(99 102 241 / 24%), transparent 48%),
+    linear-gradient(135deg, #192337 0%, #101a29 58%, #101d2a 100%);
+  border-color: rgb(165 180 252 / 34%) !important;
 }
 .page-home,
 .page-projects,
@@ -135,48 +174,55 @@ body {
   color: #bae6fd !important;
 }
 
-.route-enter {
-  animation: route-enter 360ms cubic-bezier(.2, .72, .22, 1) both;
+.app-main :is([class*="bg-zinc-950"], [class*="bg-zinc-900"], [class*="bg-slate-950"], [class*="bg-slate-900"]) {
+  background-color: rgb(17 26 37 / 82%) !important;
 }
-@keyframes route-enter {
-  from { opacity: 0; transform: translateY(10px); }
-  to { opacity: 1; transform: translateY(0); }
+.app-main :is([class*="border-zinc-800"], [class*="border-zinc-700"], [class*="border-slate-800"]) {
+  border-color: rgb(100 116 139 / 36%) !important;
+}
+.app-main :is([class*="text-zinc-500"], [class*="text-slate-500"]) {
+  color: #94a3b8 !important;
 }
 
 .app-main article,
 .app-main aside,
 .app-main a.group {
-  transition: translate 220ms ease, box-shadow 220ms ease, border-color 220ms ease;
+  transition: translate 220ms ease, box-shadow 220ms ease, border-color 220ms ease, background-color 220ms ease;
 }
 .app-main article:hover,
 .app-main aside:hover,
 .app-main a.group:hover {
-  translate: 0 -4px;
-  box-shadow: 0 14px 32px rgb(0 0 0 / 18%);
+  translate: 0 -2px;
+  box-shadow: 0 8px 20px rgb(125 211 252 / 5%);
+}
+
+.app-content > footer {
+  position: relative;
+  z-index: 1;
+  isolation: isolate;
+  background-color: #070a0f;
+  background-image:
+    radial-gradient(ellipse at 52% 0%, rgb(25 57 80 / 16%), transparent 55%),
+    linear-gradient(115deg, #0a1018 0%, #070a0f 52%, #090d14 100%);
+  box-shadow: 0 -1px 0 rgb(148 163 184 / 8%);
+}
+
+.app-content > footer a {
+  transition: color 180ms ease, translate 180ms ease;
+}
+.app-content > footer a:hover {
+  translate: 0 -1px;
 }
 .app-main article:focus-within,
 .app-main a.group:focus-visible {
   outline: 2px solid rgb(56 189 248 / 65%);
   outline-offset: 3px;
 }
-@supports (animation-timeline: view()) {
-  .app-main article,
-  .app-main aside,
-  .app-main form,
-  .app-main a.group {
-    animation: card-enter-view 1ms linear both;
-    animation-timeline: view();
-    animation-range: entry 0% entry 38%;
-    transform-origin: center center;
-    backface-visibility: hidden;
-  }
-}
-@keyframes card-enter-view {
-  from { opacity: 0; transform: perspective(900px) rotateY(-9deg) rotateX(4deg) translateY(14px) scale(.98); }
-  to { opacity: 1; transform: perspective(900px) rotateY(0) rotateX(0) translateY(0) scale(1); }
-}
-
 @media (max-width: 767px) {
+  .app-main {
+    padding-bottom: 5.75rem;
+  }
+
   html,
   body {
     scrollbar-width: none;
@@ -190,11 +236,6 @@ body {
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .route-enter { animation: none; }
-  .app-main article,
-  .app-main aside,
-  .app-main form,
-  .app-main a.group { animation: none !important; }
   .app-main article,
   .app-main aside,
   .app-main a.group { transition: none; }

@@ -1,4 +1,5 @@
 import Image from "next/image";
+import ScrollReveal from "@/components/ScrollReveal";
 
 
 const projects = [
@@ -74,8 +75,9 @@ export default function ProjectsPage() {
       <h1 className="text-4xl font-bold tracking-tight text-zinc-100 sm:text-5xl">Projects</h1>
       <p className="mb-10 mt-3 font-mono text-sm text-blue-200/80 sm:text-base">Playground · small ideas to useful products</p>
       <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 xl:grid-cols-3">
-        {projects.map((project) => (
-          <article key={project.title} className="education-style-card group flex h-full flex-col overflow-hidden rounded-2xl border border-zinc-800 bg-zinc-900/60 transition duration-300 hover:-translate-y-1 hover:border-zinc-600 hover:bg-zinc-900">
+        {projects.map((project, index) => (
+          <ScrollReveal key={project.title} className="h-full" delay={index * 0.1}>
+          <article className="education-style-card group flex h-full flex-col overflow-hidden rounded-2xl border border-zinc-800 bg-zinc-900/60 transition duration-300 hover:border-zinc-600 hover:bg-zinc-900">
             <div className="relative aspect-[2/1] w-full shrink-0 overflow-hidden bg-zinc-800">
               <Image src={project.image} alt={`${project.title} preview`} fill sizes="(max-width: 640px) 100vw, (max-width: 1280px) 50vw, 33vw" className="object-cover transition duration-500 group-hover:scale-[1.02]" />
               <span className="absolute right-3 top-3 rounded-full border border-white/10 bg-zinc-950/80 px-3 py-1 text-xs text-emerald-300 backdrop-blur">{project.status}</span>
@@ -90,13 +92,14 @@ export default function ProjectsPage() {
               </div>
             </div>
           </article>
+          </ScrollReveal>
         ))}
       </div>
       <section className="mt-14 border-t border-zinc-800 pt-8">
         <p className="mb-2 font-mono text-xs uppercase tracking-[0.18em] text-zinc-500">Tools & platforms</p>
         <h2 className="mb-6 font-mono text-xl font-bold text-zinc-100">Part of my toolkit</h2>
         <div className="grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-4 xl:grid-cols-6">
-          {toolkit.map(([name, image]) => <div key={name} className="education-style-card flex items-center gap-3 rounded-xl border border-zinc-800 bg-zinc-900/50 p-3"><Image src={image} alt="" width={34} height={34} className="h-[34px] w-[34px] rounded-lg" /><span className="font-mono text-xs text-zinc-300 sm:text-sm">{name}</span></div>)}
+          {toolkit.map(([name, image], index) => <ScrollReveal key={name} delay={index * 0.025}><div className="education-style-card flex items-center gap-3 rounded-xl border border-zinc-800 bg-zinc-900/50 p-3"><Image src={image} alt="" width={34} height={34} className="h-[34px] w-[34px] rounded-lg" /><span className="font-mono text-xs text-zinc-300 sm:text-sm">{name}</span></div></ScrollReveal>)}
         </div>
       </section>
     </section>

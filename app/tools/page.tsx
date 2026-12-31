@@ -1,5 +1,6 @@
 
 import Image from "next/image";
+import ScrollReveal from "@/components/ScrollReveal";
 
 const tools = [
   // Development environments
@@ -59,13 +60,14 @@ export default function ToolsPage() {
       </p>
 
       <div className="space-y-12">
-        {categories.slice(1).map((category) => {
+        {categories.slice(1).map((category, categoryIndex) => {
           const categoryTools = tools.filter(
             ([, , , group]) => group === category
           );
 
           return (
-            <section key={category}>
+            <ScrollReveal key={category} delay={categoryIndex * 0.05} hover={false}>
+            <section>
               <div className="mb-5 flex items-center gap-3">
                 <h2 className="font-mono text-sm font-semibold tracking-wide text-zinc-200">
                   {category}
@@ -77,10 +79,10 @@ export default function ToolsPage() {
               </div>
 
               <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 xl:grid-cols-4">
-                {categoryTools.map(([name, description, image]) => (
+                {categoryTools.map(([name, description, image], index) => (
+                  <ScrollReveal key={name} delay={index * 0.045}>
                   <article
-                    key={name}
-                    className="education-style-card group flex items-center gap-4 rounded-xl border border-zinc-800 bg-[radial-gradient(ellipse_at_55%_50%,#3f3f46_0%,#202024_43%,#111113_83%)] p-4 transition duration-300 hover:-translate-y-1 hover:border-zinc-600"
+                    className="education-style-card tool-card-modern group flex items-center gap-4 rounded-xl border border-zinc-800 p-4 transition duration-300 hover:border-zinc-600"
                   >
                     <div className="h-12 w-12 shrink-0 overflow-hidden rounded-xl bg-white p-1">
                       <Image
@@ -109,13 +111,16 @@ export default function ToolsPage() {
                       ↗
                     </span>
                   </article>
+                  </ScrollReveal>
                 ))}
               </div>
             </section>
+            </ScrollReveal>
           );
         })}
       </div>
 
+      <ScrollReveal delay={0.1}>
       <aside className="education-style-card mt-12 flex items-start gap-3 rounded-xl border border-zinc-800 bg-zinc-900/40 p-5 text-sm leading-7 text-zinc-400">
         <span className="text-indigo-300">✦</span>
         <p>
@@ -123,6 +128,7 @@ export default function ToolsPage() {
           with every project, experiment, and engineering challenge.
         </p>
       </aside>
+      </ScrollReveal>
 
     </section>
   );

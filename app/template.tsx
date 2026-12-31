@@ -1,5 +1,6 @@
 import type { ReactNode } from "react";
+import PageTransition from "@/components/PageTransition";
 
 export default function RouteTemplate({ children }: { children: ReactNode }) {
-  return <div className="route-enter">{children}</div>;
+  return <PageTransition>{children}</PageTransition>;
 }

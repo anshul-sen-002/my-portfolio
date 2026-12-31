@@ -7,6 +7,7 @@ import { homePageStyles, spotlightStyles } from "@/public/dummyStyles";
 import { Spotlight } from "@/components/ui/Spotlight";
 import { Cover } from "@/components/ui/cover";
 import { PointerHighlight } from "@/components/ui/pointer-highlight";
+import ScrollReveal from "@/components/ScrollReveal";
 
 export default function HomePage(): React.ReactElement {
   const videoRef = useRef<HTMLVideoElement>(null);
@@ -29,7 +30,7 @@ export default function HomePage(): React.ReactElement {
           )}
         />
 
-        <Spotlight className={spotlightStyles.position} fill="#0FFF50" />
+        <Spotlight className={spotlightStyles.position} fill="#7dd3fc" />
 
         <div className={homePageStyles.gradientOverlay}/>
           <section className={homePageStyles.heroSection}>
@@ -92,6 +93,7 @@ export default function HomePage(): React.ReactElement {
               <br className="hidden sm:block" /> Always learning and building real-world projects. <span className="animate-pulse text-sky-400">_</span>
             </p>
 
+            <ScrollReveal className="mt-8" delay={0.12} hover={false}>
             <article className={homePageStyles.article.wrapper}>
               <div className={homePageStyles.article.videoContainer}>
                 <video
@@ -157,6 +159,8 @@ export default function HomePage(): React.ReactElement {
                 </div>
               </div>
             </article>
+            </ScrollReveal>
+
           </section>
         
         </div>

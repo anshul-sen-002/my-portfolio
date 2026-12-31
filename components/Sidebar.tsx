@@ -23,6 +23,14 @@ const navItems = [
   ["/tools", "Tools", iconPaths.tools],
   ["/about", "About", iconPaths.about], ["/contact", "Contact", iconPaths.contact],
 ] as const;
+const bottomNavItems = [
+  ["/", "Home", iconPaths.home],
+  ["/projects", "Projects", iconPaths.projects],
+  ["/experience", "Experience", iconPaths.experience],
+  ["/education", "Education", iconPaths.education],
+  ["/about", "About", iconPaths.about],
+  ["/contact", "Contact", iconPaths.contact],
+] as const;
 const socials = [
   
   ["LinkedIn", "https://www.linkedin.com/in/anshul-verma-72085435b", "M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455zM5.337 7.433a2.064 2.064 0 1 1 0-4.128 2.064 2.064 0 0 1 0 4.128zM3.555 9h3.564v11.452H3.555z"],
@@ -83,13 +91,12 @@ export default function Sidebar() {
         <div className={s.mobileFooter}><div className={s.mobileFooterText}>Made by Anshul · © 2026</div></div>
       </div>
     </div>
-    {pathname !== "/" && (
-      <nav className={s.bottomNav} aria-label="Quick navigation">
+    {pathname !== "/" && <nav className={s.bottomNav} aria-label="Quick navigation">
         <div className={s.bottomNavContainer}>
           <div className={s.bottomNavInner}>
             <div className={s.bottomNavBar}>
               <div className={s.bottomNavGrid}>
-                {navItems.map(([href, label, d]) => (
+                {bottomNavItems.map(([href, label, d]) => (
                   <Link
                     key={href}
                     href={href}
@@ -105,7 +112,6 @@ export default function Sidebar() {
             </div>
           </div>
         </div>
-      </nav>
-    )}
+      </nav>}
   </>;
 }

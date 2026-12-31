@@ -1,4 +1,7 @@
 
+import ScrollReveal from "@/components/ScrollReveal";
+import Image from "next/image";
+
 const roles = [
   {
     role: "Independent Full-Stack Developer",
@@ -50,10 +53,8 @@ export default function ExperiencePage() {
       <div className="grid gap-8 lg:grid-cols-[1.55fr_0.75fr]">
         <div className="space-y-5">
           {roles.map((item, index) => (
-            <article
-              key={item.role}
-              className="grid grid-cols-[30px_1fr] gap-3 sm:grid-cols-[42px_1fr] sm:gap-4"
-            >
+            <ScrollReveal key={item.role} delay={index * 0.1} hover={false}>
+            <article className="grid grid-cols-[30px_1fr] gap-3 sm:grid-cols-[42px_1fr] sm:gap-4">
               <div className="relative pt-5 font-mono text-xs text-zinc-500">
                 <span>{String(index + 1).padStart(2, "0")}</span>
 
@@ -99,10 +100,12 @@ export default function ExperiencePage() {
                 </div>
               </div>
             </article>
+            </ScrollReveal>
           ))}
         </div>
 
-        <aside className="education-style-card h-fit rounded-2xl border border-zinc-800 bg-zinc-900/50 p-6 lg:sticky lg:top-8">
+        <ScrollReveal className="h-fit lg:sticky lg:top-8" delay={0.16} hover={false}>
+        <aside className="education-style-card h-fit rounded-2xl border border-zinc-800 bg-zinc-900/50 p-6">
           <span className="grid h-11 w-11 place-items-center rounded-xl bg-indigo-400/10 text-xl text-indigo-300">
             ✳
           </span>
@@ -129,7 +132,55 @@ export default function ExperiencePage() {
             Let's talk ↗
           </a>
         </aside>
+        </ScrollReveal>
       </div>
+
+      <ScrollReveal className="mt-10" delay={0.18} hover={false}>
+        <section aria-labelledby="recent-achievement-heading">
+          <div className="mb-4 flex items-center gap-5 md:mb-6">
+            <h2 id="recent-achievement-heading" className="shrink-0 font-mono text-sm font-bold uppercase tracking-[0.24em] text-sky-300 sm:text-base">
+              // Recent achievement
+            </h2>
+            <span className="h-px flex-1 bg-gradient-to-r from-sky-400/40 to-transparent" />
+          </div>
+
+          <article className="overflow-hidden rounded-2xl border border-sky-300/20 bg-slate-900/80">
+            <a
+              href="/image.webp"
+              target="_blank"
+              rel="noreferrer"
+              aria-label="Open Bharat Builds Tour participation certificate"
+              className="group block overflow-hidden border-b border-sky-300/10 bg-slate-900"
+            >
+              <Image
+                src="/image.webp"
+                alt="Certificate of participation in First Commit, Event 01 of the Bharat Builds Tour, dated 20 September 2026"
+                width={3000}
+                height={1688}
+                sizes="(max-width: 768px) 100vw, 1100px"
+                className="h-auto w-full transition duration-300 group-hover:scale-[1.01]"
+              />
+            </a>
+            <div className="p-5 sm:p-6">
+              <div className="mb-3 flex flex-wrap items-center gap-3">
+                <span className="rounded-full border border-sky-300/20 bg-sky-400/10 px-3 py-1 font-mono text-xs font-semibold uppercase tracking-wider text-sky-300">
+                  Hackathon
+                </span>
+                <span className="font-mono text-xs text-slate-400">20 September 2026</span>
+              </div>
+              <h3 className="text-lg font-semibold text-slate-100 sm:text-xl">
+                Bharat Builds Tour: First Commit
+              </h3>
+              <p className="mt-2 max-w-3xl text-sm leading-6 text-slate-300 sm:text-base">
+                Participated with my team in Event 01, hosted by WeMakeDevs with AWS, and shipped a project during the hackathon.
+              </p>
+              <p className="mt-4 font-mono text-xs text-sky-300/80">
+                Certificate of participation · Click the certificate to view full size
+              </p>
+            </div>
+          </article>
+        </section>
+      </ScrollReveal>
     </section>
   );
 }

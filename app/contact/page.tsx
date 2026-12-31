@@ -1,5 +1,6 @@
 
 import Link from "next/link";
+import ScrollReveal from "@/components/ScrollReveal";
 
 const contacts = [
   {
@@ -13,6 +14,12 @@ const contacts = [
     value: "@Ans_hul__verma",
     href: "https://x.com/Ans_hul__verma",
     icon: "𝕏",
+  },
+  {
+    name: "WhatsApp",
+    value: "+91 92584 83604",
+    href: "https://wa.me/919258483604?text=Hi%20Anshul%2C%20I%27d%20like%20to%20connect%20about%20a%20development%20problem%20or%20project.",
+    icon: "WA",
   },
 ];
 
@@ -39,12 +46,16 @@ export default function ContactPage() {
         Open to entry-level opportunities and collaborations
       </div>
 
+      <p className="mb-4 max-w-2xl text-sm leading-6 text-zinc-300 sm:text-base">
+        Need help solving a development problem or want to connect? Message me on WhatsApp.
+      </p>
+
       {/* Contact links */}
       <div className="mx-auto mb-7 grid w-full max-w-2xl grid-cols-1 gap-4 sm:grid-cols-2">
 
-        {contacts.map((contact) => (
+        {contacts.map((contact, index) => (
+          <ScrollReveal key={contact.name} delay={index * 0.08}>
           <a
-            key={contact.name}
             href={contact.href}
             target={contact.name === "Email" ? undefined : "_blank"}
             rel="noreferrer"
@@ -68,16 +79,18 @@ export default function ContactPage() {
               ↗
             </span>
           </a>
+          </ScrollReveal>
         ))}
 
       </div>
 
       {/* Contact form */}
+      <ScrollReveal className="mx-auto w-full max-w-3xl" delay={0.12} hover={false}>
       <form
         action="mailto:YOUR_EMAIL@example.com"
         method="post"
         encType="text/plain"
-        className="education-style-card mx-auto grid w-full max-w-3xl gap-5 rounded-2xl border border-zinc-800 bg-zinc-900/40 p-5 sm:p-7 md:p-8"
+        className="education-style-card grid w-full gap-5 rounded-2xl border border-zinc-800 bg-zinc-900/40 p-5 sm:p-7 md:p-8"
       >
 
         <div>
@@ -156,7 +169,9 @@ export default function ContactPage() {
         </p>
 
       </form>
+      </ScrollReveal>
 
+      <ScrollReveal delay={0.12} hover={false}>
       <div className="mt-10 border-t border-zinc-800 pt-6 text-center">
         <p className="font-mono text-sm text-zinc-400">
           Want to know more about my work?
@@ -169,6 +184,7 @@ export default function ContactPage() {
           Explore my projects ↗
         </Link>
       </div>
+      </ScrollReveal>
 
     </section>
   );

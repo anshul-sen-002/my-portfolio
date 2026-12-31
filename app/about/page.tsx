@@ -1,5 +1,6 @@
 
 import Link from "next/link";
+import ScrollReveal from "@/components/ScrollReveal";
 
 const topics = [
   "Backend Engineering",
@@ -76,7 +77,8 @@ export default function AboutPage() {
         ))}
       </div>
 
-      <div className="mt-6 flex flex-wrap gap-2">
+      <ScrollReveal className="mt-6" hover={false}>
+      <div className="flex flex-wrap gap-2">
         {stack.map((item) => (
           <span
             key={item}
@@ -86,10 +88,12 @@ export default function AboutPage() {
           </span>
         ))}
       </div>
+      </ScrollReveal>
 
       <div className="mt-14 space-y-12">
 
         {/* WHO I AM */}
+        <ScrollReveal hover={false}>
         <section className="border-t border-zinc-800 pt-6">
           <span className="font-mono text-xs tracking-widest text-indigo-300">
             01 / WHO I AM
@@ -114,8 +118,10 @@ export default function AboutPage() {
             complete, functional web applications.
           </p>
         </section>
+        </ScrollReveal>
 
         {/* WHAT I DO */}
+        <ScrollReveal hover={false}>
         <section className="border-t border-zinc-800 pt-6">
           <span className="font-mono text-xs tracking-widest text-indigo-300">
             02 / WHAT I DO
@@ -139,8 +145,10 @@ export default function AboutPage() {
             LLM integrations to build more intelligent applications.
           </p>
         </section>
+        </ScrollReveal>
 
         {/* PROJECTS */}
+        <ScrollReveal hover={false}>
         <section className="border-t border-zinc-800 pt-6">
           <span className="font-mono text-xs tracking-widest text-indigo-300">
             03 / WHAT I'VE BUILT
@@ -183,8 +191,10 @@ export default function AboutPage() {
             </li>
           </ul>
         </section>
+        </ScrollReveal>
 
         {/* THE JOURNEY */}
+        <ScrollReveal hover={false}>
         <section className="border-t border-zinc-800 pt-6">
           <span className="font-mono text-xs tracking-widest text-indigo-300">
             04 / THE JOURNEY AHEAD
@@ -207,10 +217,12 @@ export default function AboutPage() {
             possibilities of AI-powered software.
           </p>
         </section>
+        </ScrollReveal>
 
       </div>
 
-      <div className="mt-10 flex flex-wrap gap-3">
+      <ScrollReveal className="mt-10" hover={false}>
+      <div className="flex flex-wrap gap-3">
         <Link
           href="/contact"
           className="rounded-lg bg-zinc-100 px-5 py-3 font-mono text-sm font-semibold text-zinc-950 transition hover:bg-white"
@@ -225,6 +237,7 @@ export default function AboutPage() {
           View experience
         </Link>
       </div>
+      </ScrollReveal>
 
     </section>
   );
